@@ -30,6 +30,8 @@ ZIP 根目录必须有 `job.json`，素材使用相对路径。不要把 `output
 
 `sourceFile.type` 支持 `docx`、`markdown`、`text`。Markdown 图片与源文件放在同一目录。
 
+可选 `cardTitle`：第一张卡先显示的大标题，支持超过 20 字并自动换行，仅显示一次，不参与小红书笔记标题的 20 字限制。不需要标题时省略。
+
 ## AI 主编
 
 ```json
